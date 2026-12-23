@@ -2,39 +2,39 @@ export function Expertise() {
   const categories = [
     {
       num: '01',
-      title: 'Frontend',
-      desc: 'Interfaces, design systems and type-safe component contracts.',
-      chips: ['React', 'TypeScript', 'Tailwind CSS', 'HTML5 & CSS3'],
+      title: 'Languages',
+      desc: 'Core programming languages for scripting, web, and systems.',
+      chips: ['Python', 'JavaScript', 'C'],
     },
     {
       num: '02',
-      title: 'Backend',
-      desc: 'Service layers, APIs and secure business logic.',
-      chips: ['NestJS', 'REST APIs', 'Auth & Authorization'],
+      title: 'Cloud (AWS) — Core',
+      desc: 'Compute, serverless, APIs, storage, and content delivery.',
+      chips: ['EC2', 'Lambda', 'API Gateway', 'S3', 'DynamoDB', 'RDS', 'CloudFront', 'EFS'],
     },
     {
       num: '03',
-      title: 'Database',
-      desc: 'Relational modelling, migrations and caching.',
-      chips: ['PostgreSQL', 'MySQL', 'Prisma ORM', 'Redis'],
+      title: 'Cloud (AWS) — Network & Security',
+      desc: 'Multi-tier networking, identity, access, and observability.',
+      chips: ['VPC', 'NAT Gateway', 'ALB', 'Route 53', 'Cognito', 'IAM', 'CloudTrail', 'SSM', 'Athena'],
     },
     {
       num: '04',
-      title: 'Cloud',
-      desc: 'AWS infrastructure designed for availability.',
-      chips: ['AWS (EC2, S3, VPC)', 'API Gateway', 'CloudFront', 'Route 53', 'IAM Roles'],
+      title: 'DevOps & Containers',
+      desc: 'Containerization, orchestration, web servers, and tooling.',
+      chips: ['Docker', 'Kubernetes (Minikube)', 'NGINX', 'Apache', 'Linux', 'Git'],
     },
     {
       num: '05',
-      title: 'DevOps',
-      desc: 'Delivery pipelines, containers and infrastructure as code.',
-      chips: ['Docker', 'Kubernetes', 'Terraform', 'Git & GitHub'],
+      title: 'Web & Mobile',
+      desc: 'Responsive web interfaces and cross-platform mobile apps.',
+      chips: ['React.js', 'React Native', 'HTML', 'CSS'],
     },
     {
       num: '06',
-      title: 'Tools',
-      desc: 'The daily working environment.',
-      chips: ['VS Code', 'Vite', 'Postman', 'Linux CLI'],
+      title: 'Databases',
+      desc: 'Relational, NoSQL, and object storage services.',
+      chips: ['MySQL', 'MariaDB', 'DynamoDB', 'RDS', 'S3'],
     },
   ];
 
@@ -45,13 +45,13 @@ export function Expertise() {
           <div className="mb-[22px] flex items-center gap-[14px]">
             <span className="iv-label iv-signal">04</span>
             <span className="h-px w-[44px] bg-vermilion" />
-            <span className="iv-label iv-muted">Technical expertise</span>
+            <span className="iv-label iv-muted">Technical skills</span>
           </div>
           <h2 className="max-w-[760px] text-[2rem] font-normal leading-[1.1] tracking-[-0.02em] text-graphite sm:text-[2.875rem]">
-            Core technologies, languages, frameworks, and infrastructure tools.
+            Core technologies, AWS services, containers, and web tooling.
           </h2>
           <p className="mt-4 max-w-[600px] text-[18px] leading-[1.6] text-bodyink">
-            The toolkit I use daily, grouped the way I work with it.
+            The technical stack from my resume, grouped by domain.
           </p>
         </div>
 

@@ -61,7 +61,7 @@ export function Footer() {
               Contact
             </a>
             <a href="/Sumanth_RK_CV.pdf" download="Sumanth_RK_CV.pdf" className="iv-label lnk">
-              Résumé
+              Resume
             </a>
           </nav>
 

@@ -4,27 +4,27 @@ export function SelectedWork() {
   const secondaryProjects = [
     {
       num: '02',
-      tag: 'Real-Time',
-      title: 'Event Ingestion Pipeline',
-      desc: 'Open-source software project with clean architecture and modern developer tooling.',
-      lang: 'Python',
-      url: 'https://github.com/sumanthrk00/event-ingestion-pipeline-123',
+      tag: 'Containers',
+      title: 'Containerized Student Management System',
+      desc: 'Containerized 4 backend services with Docker and Docker Compose, cutting environment setup from hours to under 15 minutes; managed Kubernetes workloads on AWS EC2 with Minikube and custom YAML manifests.',
+      lang: 'Docker · Kubernetes · AWS EC2',
+      url: 'https://github.com/sumanthrk00',
     },
     {
       num: '03',
-      tag: 'Cross-Platform',
-      title: 'Offline Sync App',
-      desc: 'Open-source software project with clean architecture and modern developer tooling.',
-      lang: 'TypeScript',
-      url: 'https://github.com/sumanthrk00/offline-sync-app',
+      tag: 'Networking',
+      title: 'Secure Multi-Tier Cloud Network Architecture',
+      desc: 'Architected a multi-tier VPC with 2 public and 2 private subnets enforcing least-privilege access controls. Integrated ALB, CloudFront, NAT Gateway, SSM Session Manager, NGINX reverse proxy, and Apache + MariaDB.',
+      lang: 'AWS VPC · ALB · NGINX · MariaDB',
+      url: 'https://github.com/sumanthrk00',
     },
     {
       num: '04',
-      tag: 'Assistant',
-      title: 'Aria Assistant',
-      desc: 'Open-source software project with clean architecture and modern developer tooling.',
-      lang: 'TypeScript',
-      url: 'https://github.com/sumanthrk00/Aria-assistant',
+      tag: 'Serverless',
+      title: 'Serverless REST API',
+      desc: 'Designed and deployed a fully serverless REST API using AWS API Gateway, Lambda, and DynamoDB, delivering sub-millisecond NoSQL data access with IAM-based security and API throttling.',
+      lang: 'Lambda · API Gateway · DynamoDB',
+      url: 'https://github.com/sumanthrk00',
     },
   ];
 
@@ -35,15 +35,15 @@ export function SelectedWork() {
           <div className="mb-[22px] flex items-center gap-[14px]">
             <span className="iv-label iv-signal">07</span>
             <span className="h-px w-[44px] bg-vermilion" />
-            <span className="iv-label iv-muted">Selected work</span>
+            <span className="iv-label iv-muted">Projects</span>
             <span className="iv-label iv-muted ml-auto hidden sm:block">01 / 04</span>
           </div>
           <h2 className="max-w-[760px] text-[2rem] font-normal leading-[1.1] tracking-[-0.02em] text-graphite sm:text-[2.875rem]">
-            Systems designed and shipped end to end.
+            Cloud systems designed and deployed end to end.
           </h2>
           <p className="mt-4 max-w-[600px] text-[18px] leading-[1.6] text-bodyink">
-            A few builds I&#x27;ve taken from cloud architecture to production — starting with the
-            flagship platform.
+            Four cloud projects spanning multi-region serverless systems, Kubernetes orchestration,
+            secure multi-tier VPCs, and REST APIs.
           </p>
         </div>
 
@@ -57,47 +57,47 @@ export function SelectedWork() {
           {/* Left Side */}
           <div className="px-6 pb-8 pt-7 sm:px-9">
             <div className="flex flex-wrap gap-2">
-              <span className="tag-ivory">Multi-Tenant</span>
-              <span className="tag-ivory">Real-Time</span>
-              <span className="tag-ivory">Cloud</span>
-              <span className="tag-ivory">Infrastructure</span>
+              <span className="tag-ivory">Multi-Region</span>
+              <span className="tag-ivory">Serverless</span>
+              <span className="tag-ivory">AWS</span>
+              <span className="tag-ivory">Security</span>
             </div>
 
             <h3 className="mt-4 text-[1.75rem] font-normal leading-[1.1] tracking-[-0.02em] sm:text-[36px]">
               <a
-                href="https://github.com/sumanthrk00/multi-tenant-platform"
+                href="https://github.com/sumanthrk00"
                 target="_blank"
                 rel="noreferrer"
                 className="lnk inline-flex items-start gap-2"
               >
-                Multi-Tenant Cloud Platform
+                Multi-Region Serverless Data Dashboard
                 <ArrowUpRight className="mt-2 h-5 w-5 shrink-0 text-vermilion" />
               </a>
             </h3>
 
             <p className="mt-6 border-l-2 border-vermilion pl-[18px] text-[26px] italic leading-[1.3] text-vermilion sm:text-[30px]">
-              A scalable SaaS backbone on AWS
+              Globally distributed dashboard on AWS
             </p>
 
-            <div className="my-6 flex gap-10">
+            <div className="my-6 flex flex-wrap gap-10">
               <div>
                 <span className="block text-[38px] font-normal leading-none tracking-[-0.02em] sm:text-[44px]">
-                  2M+
+                  40%
                 </span>
-                <span className="iv-label iv-muted">Daily requests</span>
+                <span className="iv-label iv-muted">Lower latency</span>
               </div>
               <div>
                 <span className="block text-[38px] font-normal leading-none tracking-[-0.02em] sm:text-[44px]">
-                  99.98%
+                  99.9%
                 </span>
-                <span className="iv-label iv-muted">Uptime</span>
+                <span className="iv-label iv-muted">Availability</span>
               </div>
             </div>
 
             <p className="text-[17px] leading-[1.7] text-bodyink">
-              Designed and shipped a multi-tenant platform serving 2M+ daily requests. Provisioned
-              isolated VPCs, an Application Load Balancer fronting EC2 autoscaling groups, and API
-              Gateway with per-tenant throttling and usage plans.
+              Built a globally distributed dashboard with AWS Lambda and Amazon Cognito supporting
+              secure authentication for 100+ concurrent users, backed by CloudFront CDN and
+              multi-region S3 replication.
             </p>
           </div>
 
@@ -107,39 +107,30 @@ export function SelectedWork() {
               <span className="inline-block relative aspect-[16/9] w-full object-cover">
                 <img
                   src="/project-plate.jpg"
-                  alt="Multi-Tenant Cloud Platform"
+                  alt="Multi-Region Serverless Data Dashboard"
                   className="h-full w-full object-cover"
                 />
               </span>
-              <p className="cap-ivory">Plate 07 — Multi-Tenant Cloud Platform</p>
+              <p className="cap-ivory">Plate 07 — Multi-Region Serverless Data Dashboard</p>
             </div>
 
             <ul className="mt-6 space-y-3">
               <li className="flex gap-3 text-[16px] leading-[1.6] text-bodyink">
                 <span className="mt-[9px] h-[5px] w-[5px] shrink-0 bg-vermilion" />
-                Autoscaling EC2 fleet behind an ALB with zero-downtime deploys
+                Secure authentication for 100+ concurrent users via AWS Lambda and Amazon Cognito
               </li>
               <li className="flex gap-3 text-[16px] leading-[1.6] text-bodyink">
                 <span className="mt-[9px] h-[5px] w-[5px] shrink-0 bg-vermilion" />
-                Per-tenant throttling and API keys via API Gateway usage plans
+                CloudFront CDN with multi-region S3 replication cutting latency by 40% (99.9% availability)
               </li>
               <li className="flex gap-3 text-[16px] leading-[1.6] text-bodyink">
                 <span className="mt-[9px] h-[5px] w-[5px] shrink-0 bg-vermilion" />
-                Private subnets + NAT gateways with least-privilege IAM roles
+                VPC peering and proxy routing eliminating public exposure of 3 backend services
               </li>
             </ul>
 
             <div className="mt-6 flex flex-wrap gap-2">
-              {[
-                'Java',
-                'Spring Boot',
-                'AWS',
-                'EC2',
-                'VPC',
-                'API Gateway',
-                'Load Balancer',
-                'MySQL',
-              ].map((tech) => (
+              {['AWS Lambda', 'Amazon Cognito', 'CloudFront', 'S3', 'VPC'].map((tech) => (
                 <span key={tech} className="chip-ivory">
                   {tech}
                 </span>
@@ -148,7 +139,7 @@ export function SelectedWork() {
 
             <div className="mt-7">
               <a
-                href="https://github.com/sumanthrk00/multi-tenant-platform"
+                href="https://github.com/sumanthrk00"
                 target="_blank"
                 rel="noreferrer"
                 className="btn-ivory"
@@ -175,15 +166,15 @@ export function SelectedWork() {
                 {p.title}
               </h3>
               <p className="mt-2.5 flex-1 text-[16px] leading-[1.6] text-bodyink">{p.desc}</p>
-              <div className="mt-5 flex items-center justify-between border-t border-ruleline pt-4">
+              <div className="mt-5 flex items-center justify-between gap-2 border-t border-ruleline pt-4">
                 <span className="iv-label iv-muted">{p.lang}</span>
                 <a
                   href={p.url}
                   target="_blank"
                   rel="noreferrer"
-                  className="iv-label iv-signal lnk inline-flex items-center gap-2"
+                  className="iv-label iv-signal lnk inline-flex shrink-0 items-center gap-2"
                 >
-                  Repository
+                  GitHub
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
               </div>
