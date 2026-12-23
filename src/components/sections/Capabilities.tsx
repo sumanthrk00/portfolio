@@ -2,23 +2,23 @@ export function Capabilities() {
   const capabilities = [
     {
       num: '01',
-      title: 'Frontend Engineering',
-      desc: 'Building fast, responsive, and modern web applications.',
+      title: 'Cloud Architecture (AWS)',
+      desc: 'Designing secure multi-tier VPCs, CloudFront CDNs, load balancers, and least-privilege IAM topologies.',
     },
     {
       num: '02',
-      title: 'Backend Engineering',
-      desc: 'Designing scalable APIs and secure business logic.',
+      title: 'Serverless & Backend',
+      desc: 'Building scalable REST APIs and dashboards using AWS Lambda, API Gateway, DynamoDB, and Cognito.',
     },
     {
       num: '03',
-      title: 'Cloud & DevOps',
-      desc: 'Deploying reliable applications using AWS, Docker, Kubernetes, and Terraform.',
+      title: 'DevOps & Containers',
+      desc: 'Containerizing and orchestrating microservices with Docker, Docker Compose, Kubernetes (Minikube), NGINX, and Linux.',
     },
     {
       num: '04',
-      title: 'Software Architecture',
-      desc: 'Structuring clean, modular, and maintainable software systems.',
+      title: 'Web & Mobile Development',
+      desc: 'Developing responsive websites with React.js and cross-platform Android & iOS apps with React Native.',
     },
   ];
 
@@ -36,7 +36,7 @@ export function Capabilities() {
             Four tiers of the stack, engineered as one system.
           </h2>
           <p className="mt-4 max-w-[600px] text-[18px] leading-[1.6] text-bodyink">
-            From interface to infrastructure — the disciplines I work across every day.
+            From responsive interfaces to serverless APIs and secure AWS infrastructure.
           </p>
         </div>
 

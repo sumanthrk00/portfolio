@@ -1,32 +1,35 @@
 import { Download } from 'lucide-react';
 
 const skillsTicker = [
-  'React',
-  'TypeScript',
-  'Java',
-  'Python',
-  'Node.js',
-  'NestJS',
   'AWS',
+  'EC2',
+  'Lambda',
+  'API Gateway',
+  'S3',
+  'DynamoDB',
+  'CloudFront',
+  'VPC',
   'Docker',
   'Kubernetes',
-  'Terraform',
-  'PostgreSQL',
-  'MySQL',
-  'Redis',
-  'Prisma',
+  'NGINX',
   'Linux',
+  'Python',
+  'JavaScript',
+  'React.js',
+  'React Native',
+  'MySQL',
+  'Git',
 ];
 
 const chipsList = [
-  'React',
   'AWS',
-  'MySQL',
-  'React Native',
-  'Java',
-  'Python',
-  'TypeScript',
+  'Lambda',
+  'VPC',
   'Docker',
+  'Kubernetes',
+  'Python',
+  'React.js',
+  'React Native',
 ];
 
 export function Hero() {
@@ -66,19 +69,20 @@ export function Hero() {
             >
               <div className="mb-3.5 inline-flex items-center gap-[9px]">
                 <span className="h-[7px] w-[7px] rounded-full bg-vermilion animate-pulse" />
-                <span className="iv-label">Available for new opportunities</span>
+                <span className="iv-label">Seeking full-time Cloud, DevOps &amp; Software roles</span>
               </div>
 
               <div className="mb-3.5 flex flex-wrap gap-x-[18px] gap-y-2">
-                <span className="iv-label iv-signal">Full Stack Software Engineer</span>
-                <span className="iv-label iv-muted">Bengaluru, India</span>
-                <span className="iv-label iv-muted">12.9716° N / 77.5946° E</span>
+                <span className="iv-label iv-signal">Cloud · DevOps · Software Developer</span>
+                <span className="iv-label iv-muted">Chitradurga, Karnataka, India</span>
+                <span className="iv-label iv-muted">14.2251° N / 76.3980° E</span>
               </div>
 
               <p className="max-w-[540px] text-[16.5px] leading-[1.6] text-bodyink sm:text-[17.5px] lg:text-[18.5px]">
-                I am a Full Stack Software Engineer who enjoys building secure, scalable, and
-                high-performance software. My work spans modern frontend development, backend
-                engineering, cloud infrastructure, and DevOps automation.
+                Computer Science Engineering student with hands-on experience designing and deploying
+                production-grade AWS cloud architectures, serverless applications, and containerized
+                microservices. Seeking a full-time Cloud Engineer, DevOps Engineer, or Software
+                Developer role.
               </p>
 
               <div className="mt-5 sm:mt-6 flex flex-wrap gap-2.5 sm:gap-3">
@@ -88,7 +92,7 @@ export function Hero() {
                   className="btn-ivory btn-ivory-solid"
                 >
                   <Download className="h-[13px] w-[13px]" />
-                  Download résumé
+                  Download Resume
                 </a>
                 <a
                   href="https://github.com/sumanthrk00"
@@ -99,7 +103,7 @@ export function Hero() {
                   GitHub
                 </a>
                 <a
-                  href="http://linkedin.com/in/sumanth-r-k"
+                  href="https://linkedin.com/in/sumanth-r-k"
                   target="_blank"
                   rel="noreferrer"
                   className="btn-ivory"

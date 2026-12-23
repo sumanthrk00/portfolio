@@ -83,8 +83,8 @@ export function Contact() {
         </h2>
         <p className="mt-4 max-w-[600px] text-[18px] leading-[1.6] text-bodyink">
           Have a role, a project, or an idea? Send a message and let&#x27;s connect. Based in
-          Bengaluru, India and open to full-time roles, contract work, and interesting
-          collaborations.
+          Chitradurga, Karnataka, India and seeking a full-time Cloud Engineer, DevOps Engineer, or
+          Software Developer role.
         </p>
 
         <div className="mt-10 grid gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-14">
@@ -117,13 +117,12 @@ export function Contact() {
                 </span>
               </div>
             </a>
-
             <div className="flex items-center gap-4 border-b border-ruleline pb-4">
               <MapPin className="h-[22px] w-[22px] shrink-0 text-vermilion" strokeWidth={1.5} />
               <div className="min-w-0">
                 <span className="iv-label iv-muted block">Location</span>
                 <span className="mt-1 block truncate text-[17px] text-graphite">
-                  Bengaluru, India — 12.9716 N / 77.5946 E
+                  Chitradurga, Karnataka, India — 14.2251° N / 76.3980° E
                 </span>
               </div>
             </div>
@@ -139,7 +138,7 @@ export function Contact() {
                 GitHub
               </a>
               <a
-                href="http://linkedin.com/in/sumanth-r-k"
+                href="https://linkedin.com/in/sumanth-r-k"
                 target="_blank"
                 rel="noreferrer"
                 className="iv-label lnk inline-flex items-center gap-2"
@@ -151,79 +150,79 @@ export function Contact() {
           </div>
 
           {/* Right Column: Form */}
-          <div className="border border-ruleline bg-parchment p-6 shadow-[0_10px_24px_rgba(22,19,15,0.12)] sm:p-8">
-            <form onSubmit={handleSubmit}>
-              <label className="mb-[18px] block">
-                <span className="iv-label iv-muted">Name</span>
-                <input
-                  id="name"
-                  required
-                  maxLength={120}
-                  className="field-ivory"
-                  placeholder="Your name"
-                  value={name}
-                  onChange={(e) => setName(e.target.value)}
-                />
-              </label>
+            <div className="border border-ruleline bg-parchment p-6 shadow-[0_10px_24px_rgba(22,19,15,0.12)] sm:p-8">
+              <form onSubmit={handleSubmit}>
+                <label className="mb-[18px] block">
+                  <span className="iv-label iv-muted">Name</span>
+                  <input
+                    id="name"
+                    required
+                    maxLength={120}
+                    className="field-ivory"
+                    placeholder="Your name"
+                    value={name}
+                    onChange={(e) => setName(e.target.value)}
+                  />
+                </label>
 
-              <label className="mb-[18px] block">
-                <span className="iv-label iv-muted">Email</span>
-                <input
-                  id="email"
-                  type="email"
-                  required
-                  maxLength={200}
-                  className="field-ivory"
-                  placeholder="you@company.com"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                />
-              </label>
+                <label className="mb-[18px] block">
+                  <span className="iv-label iv-muted">Email</span>
+                  <input
+                    id="email"
+                    type="email"
+                    required
+                    maxLength={200}
+                    className="field-ivory"
+                    placeholder="you@company.com"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                  />
+                </label>
 
-              <label className="mb-[18px] block">
-                <span className="iv-label iv-muted">Subject</span>
-                <input
-                  id="subject"
-                  maxLength={200}
-                  className="field-ivory"
-                  placeholder="Role, project or collaboration"
-                  value={subject}
-                  onChange={(e) => setSubject(e.target.value)}
-                />
-              </label>
+                <label className="mb-[18px] block">
+                  <span className="iv-label iv-muted">Subject</span>
+                  <input
+                    id="subject"
+                    maxLength={200}
+                    className="field-ivory"
+                    placeholder="Role, project or collaboration"
+                    value={subject}
+                    onChange={(e) => setSubject(e.target.value)}
+                  />
+                </label>
 
-              <label className="mb-[18px] block">
-                <span className="iv-label iv-muted">Message</span>
-                <textarea
-                  id="message"
-                  required
-                  rows={4}
-                  maxLength={4000}
-                  className="field-ivory resize-none"
-                  placeholder="Tell me what you're building…"
-                  value={message}
-                  onChange={(e) => setMessage(e.target.value)}
-                />
-              </label>
+                <label className="mb-[18px] block">
+                  <span className="iv-label iv-muted">Message</span>
+                  <textarea
+                    id="message"
+                    required
+                    rows={4}
+                    maxLength={4000}
+                    className="field-ivory resize-none"
+                    placeholder="Tell me what you're building…"
+                    value={message}
+                    onChange={(e) => setMessage(e.target.value)}
+                  />
+                </label>
 
-              <button
-                type="submit"
-                disabled={loading}
-                className="btn-ivory btn-ivory-solid disabled:cursor-not-allowed disabled:opacity-70"
-              >
-                <Send className="h-[13px] w-[13px]" />
-                {loading ? 'Sending…' : 'Send message'}
-              </button>
+                <button
+                  type="submit"
+                  disabled={loading}
+                  className="btn-ivory btn-ivory-solid disabled:cursor-not-allowed disabled:opacity-70"
+                >
+                  <Send className="h-[13px] w-[13px]" />
+                  {loading ? 'Sending…' : 'Send message'}
+                </button>
 
-              {sent && (
-                <p className="mt-4 flex items-center gap-2 text-xs font-mono text-emerald-700">
-                  <CheckCircle2 size={14} /> Message sent / opened in email client.
-                </p>
-              )}
-            </form>
+                {sent && (
+                  <p className="mt-4 flex items-center gap-2 text-xs font-mono text-emerald-700">
+                    <CheckCircle2 size={14} /> Message sent / opened in email client.
+                  </p>
+                )}
+              </form>
+            </div>
           </div>
         </div>
-      </div>
     </section>
   );
 }

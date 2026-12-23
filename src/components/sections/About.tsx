@@ -1,33 +1,27 @@
 export function About() {
   const chips = [
-    'Bengaluru, India',
-    'Full Stack Engineer',
-    'Cloud & DevOps',
-    'Open to Opportunities',
-    'Problem Solver',
+    'Chitradurga, Karnataka',
+    'AWS Cloud',
+    'DevOps & Containers',
+    'English (Professional)',
+    'Kannada (Native)',
+    'Hindi (Conversational)',
   ];
 
   const education = [
     {
       num: '01',
-      score: '7.4 CGPA',
-      degree: 'Bachelor of Engineering (B.E.)',
-      field: 'Computer Science & Engineering',
-      institution: 'Visvesvaraya Technological University (VTU)',
+      score: '7.3 CGPA',
+      degree: 'B.E. in Computer Science and Engineering',
+      field: 'August 2023 – Present',
+      institution: 'VTU / SJMIT, Chitradurga',
     },
     {
       num: '02',
-      score: '60%',
-      degree: 'Pre-University Course (PUC)',
-      field: 'Science (PCMB)',
-      institution: 'Mahesh PU College',
-    },
-    {
-      num: '03',
-      score: '71%',
-      degree: 'Secondary School Leaving Certificate (SSLC)',
-      field: '10th Standard',
-      institution: 'Indian International School, Chitradurga',
+      score: '59.12%',
+      degree: 'Senior Secondary (Class XII)',
+      field: 'Science (PCMB) · June 2022 – May 2023',
+      institution: 'Chitradurga',
     },
   ];
 
@@ -41,30 +35,25 @@ export function About() {
             <span className="iv-label iv-muted">About me</span>
           </div>
           <h2 className="max-w-[760px] text-[2rem] font-normal leading-[1.1] tracking-[-0.02em] text-graphite sm:text-[2.875rem]">
-            Building reliable software that scales from frontend experiences to cloud infrastructure.
+            Designing production-grade AWS cloud architectures, serverless systems, and web apps.
           </h2>
         </div>
 
         <div className="mt-9 grid gap-12 lg:grid-cols-[1.25fr_1fr] lg:gap-14">
           <div>
             <p className="mb-[18px] text-[18px] leading-[1.75] text-inkdeep dropcap">
-              I am a passionate Full Stack Software Engineer dedicated to crafting robust,
-              high-performance web applications. My expertise bridges intuitive frontend development
-              with resilient backend architectures, automated cloud deployments, and IaC
-              infrastructure. Driven by clean code and problem solving, I transform complex
-              engineering requirements into seamless digital experiences that scale effortlessly
-              under real-world demand.
+              Computer Science Engineering student with hands-on experience designing and deploying
+              production-grade AWS cloud architectures, serverless applications, and containerized
+              microservices.
             </p>
             <p className="mb-[18px] text-[18px] leading-[1.75] text-inkdeep">
-              As a Full Stack Engineer, I approach software creation with a holistic mindset. From
-              designing intuitive interfaces in React and TypeScript to structuring backend
-              microservices in NestJS and PostgreSQL, I ensure every tier of the application stack
-              is engineered for speed, safety, and maintainability.
+              Delivered 4 cloud projects covering multi-region serverless systems, Kubernetes
+              orchestration, secure multi-tier VPCs, and REST APIs. Completed internships as Junior
+              Software Intern at CodeOrigin.AI Private Limited and Frontend Development Intern at
+              MetaQode Technologies Pvt. Ltd. (React.js, React Native).
             </p>
             <p className="mb-[18px] text-[18px] leading-[1.75] text-inkdeep">
-              I thrive on containerizing services with Docker and Kubernetes, automating
-              infrastructure via Terraform on AWS, and delivering software that solves real-world
-              engineering challenges.
+              Seeking a full-time Cloud Engineer, DevOps Engineer, or Software Developer role.
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
               {chips.map((chip) => (
@@ -95,7 +84,7 @@ export function About() {
             <span className="iv-label iv-muted">Academic record</span>
           </div>
 
-          <div className="mt-8 grid border-l border-t border-ruleline lg:grid-cols-3">
+          <div className="mt-8 grid border-l border-t border-ruleline lg:grid-cols-2">
             {education.map((item) => (
               <div
                 key={item.num}
@@ -113,8 +102,8 @@ export function About() {
           </div>
 
           <p className="iv-label iv-muted mt-6 leading-[1.9]">
-            Academic journey from Indian International School, Chitradurga and Mahesh PU College to
-            Computer Science Engineering.
+            Academic journey in Chitradurga from Senior Secondary (Class XII, PCMB) to B.E. in
+            Computer Science and Engineering at VTU / SJMIT.
           </p>
         </div>
       </div>

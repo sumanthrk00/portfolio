@@ -2,48 +2,51 @@ export function SkillsMatrix() {
   const groups = [
     {
       title: 'Languages',
-      metricsCount: 4,
-      blurb: 'Core programming languages for backend, scripting, and front-end work.',
+      countLabel: '3 skills',
+      blurb: 'Core programming languages for cloud scripting, web, and systems work.',
       skills: [
-        { name: 'Java', level: 95 },
-        { name: 'Python', level: 90 },
-        { name: 'TypeScript', level: 85 },
-        { name: 'SQL', level: 88 },
+        { name: 'Python', tag: 'Scripting' },
+        { name: 'JavaScript', tag: 'Web' },
+        { name: 'C', tag: 'Systems' },
       ],
     },
     {
-      title: 'Frontend',
-      metricsCount: 3,
-      blurb: 'Building responsive, accessible interfaces for web and mobile.',
+      title: 'Web & Mobile',
+      countLabel: '4 skills',
+      blurb: 'Responsive websites and cross-platform Android & iOS applications.',
       skills: [
-        { name: 'React', level: 92 },
-        { name: 'React Native', level: 85 },
-        { name: 'Tailwind CSS', level: 90 },
+        { name: 'React.js', tag: 'Web' },
+        { name: 'React Native', tag: 'Mobile' },
+        { name: 'HTML', tag: 'Markup' },
+        { name: 'CSS', tag: 'Styling' },
       ],
     },
     {
-      title: 'AWS Cloud',
-      metricsCount: 5,
-      blurb: 'Designing secure, scalable, and highly available cloud infrastructure.',
+      title: 'Cloud (AWS)',
+      countLabel: '10 highlighted',
+      blurb: 'Compute, serverless, networking, CDN, identity, and analytics services.',
       skills: [
-        { name: 'EC2', level: 90 },
-        { name: 'S3', level: 92 },
-        { name: 'VPC', level: 88 },
-        { name: 'API Gateway', level: 85 },
-        { name: 'Load Balancer', level: 86 },
+        { name: 'EC2 & EFS', tag: 'Compute' },
+        { name: 'Lambda & API Gateway', tag: 'Serverless' },
+        { name: 'S3 & CloudFront', tag: 'Storage / CDN' },
+        { name: 'VPC, NAT Gateway & ALB', tag: 'Networking' },
+        { name: 'Route 53', tag: 'DNS' },
+        { name: 'Cognito & IAM', tag: 'Security' },
+        { name: 'CloudTrail, SSM & Athena', tag: 'Ops / Audit' },
       ],
     },
     {
-      title: 'Data & Tooling',
-      metricsCount: 6,
-      blurb: 'Relational data stores and version control for team-scale delivery.',
+      title: 'DevOps, Containers & Data',
+      countLabel: '11 skills',
+      blurb: 'Container orchestration, reverse proxies, Linux tooling, and databases.',
       skills: [
-        { name: 'MySQL', level: 88 },
-        { name: 'Git', level: 94 },
-        { name: 'GitHub', level: 92 },
-        { name: 'Docker', level: 80 },
-        { name: 'Kubernetes', level: 85 },
-        { name: 'VS Code', level: 90 },
+        { name: 'Docker', tag: 'Containers' },
+        { name: 'Kubernetes (Minikube)', tag: 'Orchestration' },
+        { name: 'NGINX & Apache', tag: 'Servers' },
+        { name: 'Linux & Git', tag: 'Tooling' },
+        { name: 'MySQL & MariaDB', tag: 'SQL' },
+        { name: 'DynamoDB', tag: 'NoSQL' },
+        { name: 'RDS & S3', tag: 'Managed Data' },
       ],
     },
   ];
@@ -58,11 +61,10 @@ export function SkillsMatrix() {
             <span className="iv-label iv-muted">Skill matrix</span>
           </div>
           <h2 className="max-w-[760px] text-[2rem] font-normal leading-[1.1] tracking-[-0.02em] text-graphite sm:text-[2.875rem]">
-            A full-stack, cloud-native toolkit.
+            A cloud-native, DevOps, and web toolkit.
           </h2>
           <p className="mt-4 max-w-[600px] text-[18px] leading-[1.6] text-bodyink">
-            From backend services to mobile apps to AWS infrastructure — I work across the stack to
-            ship complete systems.
+            From AWS networking and serverless systems to containerized microservices and React apps.
           </p>
         </div>
 
@@ -73,7 +75,7 @@ export function SkillsMatrix() {
                 <h3 className="flex-1 border-b border-graphite pb-2.5 text-[24px] font-normal leading-[1.2] text-graphite">
                   {group.title}
                 </h3>
-                <span className="iv-label iv-muted">{group.metricsCount} metrics</span>
+                <span className="iv-label iv-muted">{group.countLabel}</span>
               </div>
               <p className="mb-3 mt-2.5 text-[15px] leading-[1.5] text-muteink">{group.blurb}</p>
               <div>
@@ -84,7 +86,7 @@ export function SkillsMatrix() {
                   >
                     <span>{skill.name}</span>
                     <span className="flex-1 -translate-y-1 border-b border-dotted border-ruleline" />
-                    <em className="iv-num">{skill.level}%</em>
+                    <em className="iv-num">{skill.tag}</em>
                   </div>
                 ))}
               </div>

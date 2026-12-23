@@ -35,9 +35,9 @@ export function Footer() {
               </span>
               <span className="text-[16px] italic text-graphite">Sumanth R K</span>
             </div>
-            <p className="iv-label iv-muted mt-[18px]">Full Stack Software Engineer</p>
+            <p className="iv-label iv-muted mt-[18px]">Cloud · DevOps · Software Developer</p>
             <p className="iv-label iv-muted mt-2">
-              Bengaluru, India · <span>{istTime} IST</span>
+              Chitradurga, Karnataka, India · <span>{istTime} IST</span>
             </p>
           </div>
 
@@ -77,7 +77,7 @@ export function Footer() {
                 <Github className="h-[18px] w-[18px]" strokeWidth={1.5} />
               </a>
               <a
-                href="http://linkedin.com/in/sumanth-r-k"
+                href="https://linkedin.com/in/sumanth-r-k"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="LinkedIn"
@@ -101,10 +101,9 @@ export function Footer() {
             </a>
           </div>
         </div>
-
         <div className="flex flex-wrap items-center justify-between gap-4 border-t border-ruleline py-5">
-          <p className="iv-label iv-muted">© 2026 Sumanth R K — 12.9716 N / 77.5946 E</p>
-          <p className="iv-label iv-muted">Built full stack · React · TypeScript · AWS</p>
+          <p className="iv-label iv-muted">© 2026 Sumanth R K — 14.2251° N / 76.3980° E</p>
+          <p className="iv-label iv-muted">AWS · Docker · Kubernetes · React</p>
         </div>
       </div>
     </footer>
