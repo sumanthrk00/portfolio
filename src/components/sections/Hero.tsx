@@ -37,7 +37,7 @@ export function Hero() {
     <>
       <section id="home" className="relative pt-2 sm:pt-4 lg:pt-6">
         <div className="in">
-          <div className="grid gap-6 sm:gap-8 lg:grid-cols-[1fr_330px] xl:grid-cols-[1fr_380px] 2xl:grid-cols-[1fr_420px] lg:gap-10 xl:gap-14 lg:items-start">
+          <div className="grid gap-6 sm:gap-8 lg:grid-cols-[1fr_390px] xl:grid-cols-[1fr_410px] 2xl:grid-cols-[1fr_560px] lg:gap-10 xl:gap-12 lg:items-stretch">
             {/* Monumental Heading */}
             <h1
               className="anim-up font-normal uppercase leading-[0.92] tracking-[-0.04em] text-graphite lg:col-start-1 lg:row-start-1"
@@ -50,13 +50,13 @@ export function Hero() {
             </h1>
 
             {/* Hero Portrait Plate */}
-            <div className="w-full max-w-[340px] sm:max-w-[380px] mx-auto lg:max-w-none lg:col-start-2 lg:row-start-1 lg:row-span-2">
-              <div className="relative w-full aspect-[3/4] max-h-[520px] sm:max-h-[560px] lg:max-h-[580px] xl:max-h-[620px] overflow-hidden bg-[#16130f] shadow-[-10px_14px_30px_rgba(22,19,15,0.19)]">
+            <div className="w-full max-w-[400px] sm:max-w-[460px] mx-auto lg:max-w-none lg:w-full lg:h-full lg:col-start-2 lg:row-start-1 lg:row-span-2">
+              <div className="relative w-full aspect-[4/5] lg:aspect-auto lg:h-full overflow-hidden border border-graphite/15 bg-[#16130f] shadow-[-10px_14px_30px_rgba(22,19,15,0.19)]">
                 <span className="portrait-par relative block h-[106%] w-full overflow-hidden">
                   <img
                     src="/hero-portrait.jpg?v=2"
                     alt="Sumanth R K"
-                    className="h-full w-full object-cover scale-[1.04]"
+                    className="h-full w-full object-cover object-top"
                   />
                 </span>
               </div>

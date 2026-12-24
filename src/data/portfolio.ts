@@ -231,6 +231,24 @@ export const experienceList: ExperienceItem[] = [
 
 export const projects: Project[] = [
   {
+    id: 'orbyntra-ai-studio',
+    title: 'Orbyntra — AI Chart, Image & Video Studio',
+    category: 'AI & Data Visualization',
+    tagline: 'A multimodal creative workspace with live and demo modes',
+    description:
+      'Built a self-contained AI workspace where users can ask questions, create interactive charts from prompts or spreadsheets, generate and edit images, and create short videos. Each feature works in a zero-key demo mode and can connect to live AI providers with optional API keys.',
+    tags: ['Next.js 15', 'TypeScript', 'Tailwind CSS', 'Recharts', 'AI', 'CSV / Excel'],
+    highlights: [
+      'Created interactive bar, line, area, pie, and scatter charts from natural language prompts or CSV and Excel uploads, with editable data and PNG, SVG, and CSV exports.',
+      'Built image generation and editing tools with a before/after comparison slider, plus a video studio with playable WebM export.',
+      'Added automatic multi-provider AI routing and local demo-mode fallbacks so the app runs without paid API keys.',
+    ],
+    repoUrl: 'https://github.com/sumanthrk00/Live-Chart-',
+    liveUrl: 'https://live-chart-theta.vercel.app',
+    accent: 'from-violet-500/20 via-fuchsia-500/20 to-cyan-500/20',
+    featured: false,
+  },
+  {
     id: 'multi-region-dashboard',
     title: 'Multi-Region Serverless Data Dashboard',
     category: 'Cloud & Serverless',
@@ -244,7 +262,6 @@ export const projects: Project[] = [
       'Secured internal microservice communication using VPC peering and proxy routing, eliminating public exposure of 3 backend services.',
     ],
     repoUrl: 'https://github.com/sumanthrk00',
-    liveUrl: 'https://github.com/sumanthrk00',
     accent: 'from-cyan-500/20 via-blue-500/20 to-indigo-500/20',
     featured: true,
     metrics: [
@@ -266,7 +283,6 @@ export const projects: Project[] = [
       'Managed Kubernetes workloads on AWS EC2 using Minikube with custom YAML manifests for scalable multi-container application deployment.',
     ],
     repoUrl: 'https://github.com/sumanthrk00',
-    liveUrl: 'https://github.com/sumanthrk00',
     accent: 'from-emerald-500/20 via-teal-500/20 to-cyan-500/20',
     featured: false,
     metrics: [
@@ -287,7 +303,6 @@ export const projects: Project[] = [
       'Integrated Application Load Balancer, CloudFront, NAT Gateway, and SSM Session Manager for secure, scalable traffic management; deployed NGINX reverse proxy and Apache + MariaDB registration service.',
     ],
     repoUrl: 'https://github.com/sumanthrk00',
-    liveUrl: 'https://github.com/sumanthrk00',
     accent: 'from-blue-500/20 via-indigo-500/20 to-purple-500/20',
     featured: false,
     metrics: [
@@ -307,7 +322,6 @@ export const projects: Project[] = [
       'Designed and deployed a fully serverless REST API using AWS API Gateway, Lambda, and DynamoDB, delivering sub-millisecond NoSQL data access with IAM-based security and API throttling.',
     ],
     repoUrl: 'https://github.com/sumanthrk00',
-    liveUrl: 'https://github.com/sumanthrk00',
     accent: 'from-purple-500/20 via-pink-500/20 to-rose-500/20',
     featured: false,
     metrics: [

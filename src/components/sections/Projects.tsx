@@ -6,7 +6,14 @@ import { SectionHeading } from '@/components/SectionHeading';
 export function Projects() {
   const [filter, setFilter] = useState<string>('All');
 
-  const categories = ['All', 'Cloud & Infrastructure', 'Backend & Data', 'Mobile & Cloud', 'DevOps & IaC'];
+  const categories = [
+    'All',
+    'Cloud & Infrastructure',
+    'Backend & Data',
+    'Mobile & Cloud',
+    'DevOps & IaC',
+    'AI & Data Visualization',
+  ];
 
   const featuredProject = projects.find((p) => p.featured) || projects[0];
   const otherProjects = projects.filter((p) => p.id !== featuredProject.id);
